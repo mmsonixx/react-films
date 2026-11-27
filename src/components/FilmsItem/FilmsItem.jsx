@@ -1,7 +1,14 @@
 import PropTypes from "prop-types";
 export const FilmsItem = ({ film }) => (
   <>
-    <li className="item">
+    <li className="item" style={{
+      boxShadow: "2px 3px 3px 2px black",
+padding: 20,
+display: "flex",
+flexDirection: " column",
+gap: "10px",
+borderRadius: "5%",
+    }}>
       {film.title.length > 0 && <h2 className="item__title">{film.title}</h2>}
       <p>{film.year}</p>
       {film.description.length > 0 ? (
