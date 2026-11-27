@@ -1,7 +1,8 @@
 import PropTypes from "prop-types";
+import styles from  "./FilmsItem.module.css";
 export const FilmsItem = ({ film }) => (
   <>
-    <li className="item" style={{
+    <li className={styles.item} style={{
       boxShadow: "2px 3px 3px 2px black",
 padding: 20,
 display: "flex",
@@ -17,7 +18,7 @@ borderRadius: "5%",
         <p>No information available</p>
       )}
       <p>{film.rating}</p>
-      <img src={film.poster} alt={film.title} className="item__poster" />
+      <img src={film.poster} alt={film.title} className={styles.item__poster} />
       <p>{film.genre}</p>
     </li>
   </>
